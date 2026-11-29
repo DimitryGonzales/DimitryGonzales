@@ -89,7 +89,7 @@
 <h2>Some of my statistics</h2>
 
 <!--START_SECTION:statistics-->
-![Code Time](http://img.shields.io/badge/Code%20Time-122%20hrs%2032%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-123%20hrs%2040%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -128,18 +128,18 @@ Sunday                   121 commits         ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Bash                     2 hrs 53 mins       ████████░░░░░░░░░░░░░░░░░   30.13 % 
-shell script             1 hr 56 mins        █████░░░░░░░░░░░░░░░░░░░░   20.17 % 
-TypeScript               1 hr 4 mins         ███░░░░░░░░░░░░░░░░░░░░░░   11.30 % 
-JavaScript               1 hr 4 mins         ███░░░░░░░░░░░░░░░░░░░░░░   11.23 % 
-Other                    37 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.56 % 
+Bash                     2 hrs 53 mins       ████████░░░░░░░░░░░░░░░░░   33.29 % 
+shell script             1 hr 56 mins        ██████░░░░░░░░░░░░░░░░░░░   22.29 % 
+JavaScript               51 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.84 % 
+Other                    37 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.25 % 
+TypeScript               27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.26 % 
 
 🔥 Editors: 
-Zed                      9 hrs 35 mins       █████████████████████████   100.00 % 
+Zed                      8 hrs 40 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    9 hrs 23 mins       ████████████████████████░   97.98 % 
-Windows                  11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.02 % 
+Linux                    8 hrs 28 mins       ████████████████████████░   97.77 % 
+Windows                  11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.23 % 
 ```
 
 **I Mostly Code in Java** 
@@ -155,7 +155,7 @@ JavaScript               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 2026-11-28 05:30:25 UTC
+ Last Updated on 2026-11-29 04:36:24 UTC
 <!--END_SECTION:statistics-->
 
 <hr>
