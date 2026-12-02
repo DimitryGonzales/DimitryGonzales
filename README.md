@@ -89,13 +89,13 @@
 <h2>Some of my statistics</h2>
 
 <!--START_SECTION:statistics-->
-![Code Time](http://img.shields.io/badge/Code%20Time-131%20hrs%2020%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-133%20hrs%208%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 27.1 kB Used in GitHub's Storage 
  > 
-> 🏆 424 Contributions in the Year 2026
+> 🏆 430 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -106,21 +106,21 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                109 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.34 % 
-🌆 Daytime                173 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.24 % 
-🌃 Evening                865 commits         █████████████████░░░░░░░░   66.18 % 
-🌙 Night                  160 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.24 % 
+🌞 Morning                108 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.23 % 
+🌆 Daytime                177 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.49 % 
+🌃 Evening                867 commits         █████████████████░░░░░░░░   66.08 % 
+🌙 Night                  160 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.20 % 
 ```
 📅 **I'm Most Productive on Monday** 
 
 ```text
-Monday                   646 commits         ████████████░░░░░░░░░░░░░   49.43 % 
-Tuesday                  182 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.93 % 
-Wednesday                32 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.45 % 
-Thursday                 141 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.79 % 
-Friday                   88 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.73 % 
-Saturday                 93 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.12 % 
-Sunday                   125 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.56 % 
+Monday                   646 commits         ████████████░░░░░░░░░░░░░   49.24 % 
+Tuesday                  187 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.25 % 
+Wednesday                32 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.44 % 
+Thursday                 141 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.75 % 
+Friday                   88 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.71 % 
+Saturday                 93 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.09 % 
+Sunday                   125 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.53 % 
 ```
 
 
@@ -128,33 +128,33 @@ Sunday                   125 commits         ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Bash                     5 hrs 57 mins       ██████████░░░░░░░░░░░░░░░   39.24 % 
-shell script             5 hrs 23 mins       █████████░░░░░░░░░░░░░░░░   35.50 % 
-Other                    1 hr 28 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.76 % 
-Markdown                 52 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.77 % 
-JavaScript               15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.74 % 
+Bash                     5 hrs 59 mins       █████████░░░░░░░░░░░░░░░░   35.28 % 
+shell script             5 hrs 23 mins       ████████░░░░░░░░░░░░░░░░░   31.74 % 
+Markdown                 2 hrs 8 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.63 % 
+Other                    1 hr 28 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.73 % 
+Java                     23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.28 % 
 
 🔥 Editors: 
-Zed                      15 hrs 11 mins      █████████████████████████   100.00 % 
+Zed                      16 hrs 59 mins      █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    15 hrs 11 mins      █████████████████████████   100.00 % 
+Linux                    16 hrs 59 mins      █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Java** 
 
 ```text
-Java                     12 repos            ████████████░░░░░░░░░░░░░   50.00 % 
-HTML                     3 repos             ███░░░░░░░░░░░░░░░░░░░░░░   12.50 % 
-Python                   3 repos             ███░░░░░░░░░░░░░░░░░░░░░░   12.50 % 
-TypeScript               2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.33 % 
-JavaScript               1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   04.17 % 
+Java                     13 repos            █████████████░░░░░░░░░░░░   52.00 % 
+HTML                     3 repos             ███░░░░░░░░░░░░░░░░░░░░░░   12.00 % 
+Python                   3 repos             ███░░░░░░░░░░░░░░░░░░░░░░   12.00 % 
+TypeScript               2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.00 % 
+JavaScript               1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   04.00 % 
 ```
 
 
 
 
- Last Updated on 2026-12-01 13:01:40 UTC
+ Last Updated on 2026-12-02 19:09:25 UTC
 <!--END_SECTION:statistics-->
 
 <hr>
