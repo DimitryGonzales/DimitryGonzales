@@ -89,38 +89,38 @@
 <h2>Some of my statistics</h2>
 
 <!--START_SECTION:statistics-->
-![Code Time](http://img.shields.io/badge/Code%20Time-133%20hrs%208%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-133%20hrs%2050%20mins-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 27.1 kB Used in GitHub's Storage 
+> 📦 27.3 kB Used in GitHub's Storage 
  > 
-> 🏆 430 Contributions in the Year 2026
+> 🏆 441 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
-> 📜 12 Public Repositories 
+> 📜 10 Public Repositories 
  > 
-> 🔑 9 Private Repositories 
+> 🔑 11 Private Repositories 
  > 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                108 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.23 % 
-🌆 Daytime                177 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.49 % 
-🌃 Evening                867 commits         █████████████████░░░░░░░░   66.08 % 
-🌙 Night                  160 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.20 % 
+🌞 Morning                112 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.47 % 
+🌆 Daytime                179 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.53 % 
+🌃 Evening                868 commits         ████████████████░░░░░░░░░   65.61 % 
+🌙 Night                  164 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.40 % 
 ```
 📅 **I'm Most Productive on Monday** 
 
 ```text
-Monday                   646 commits         ████████████░░░░░░░░░░░░░   49.24 % 
-Tuesday                  187 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.25 % 
-Wednesday                32 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.44 % 
-Thursday                 141 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.75 % 
-Friday                   88 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.71 % 
-Saturday                 93 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.09 % 
-Sunday                   125 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.53 % 
+Monday                   646 commits         ████████████░░░░░░░░░░░░░   48.83 % 
+Tuesday                  187 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.13 % 
+Wednesday                33 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.49 % 
+Thursday                 151 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.41 % 
+Friday                   88 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.65 % 
+Saturday                 93 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.03 % 
+Sunday                   125 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.45 % 
 ```
 
 
@@ -128,17 +128,17 @@ Sunday                   125 commits         ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Bash                     5 hrs 59 mins       █████████░░░░░░░░░░░░░░░░   35.28 % 
-shell script             5 hrs 23 mins       ████████░░░░░░░░░░░░░░░░░   31.74 % 
-Markdown                 2 hrs 8 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.63 % 
-Other                    1 hr 28 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.73 % 
-Java                     23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.28 % 
+Bash                     5 hrs 55 mins       █████████░░░░░░░░░░░░░░░░   34.59 % 
+shell script             5 hrs 6 mins        ███████░░░░░░░░░░░░░░░░░░   29.77 % 
+Markdown                 2 hrs 22 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.88 % 
+Other                    1 hr 28 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.65 % 
+Java                     40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.91 % 
 
 🔥 Editors: 
-Zed                      16 hrs 59 mins      █████████████████████████   100.00 % 
+Zed                      17 hrs 8 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    16 hrs 59 mins      █████████████████████████   100.00 % 
+Linux                    17 hrs 8 mins       █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Java** 
@@ -154,7 +154,7 @@ JavaScript               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 2026-12-02 19:09:25 UTC
+ Last Updated on 2026-12-03 22:49:23 UTC
 <!--END_SECTION:statistics-->
 
 <hr>
