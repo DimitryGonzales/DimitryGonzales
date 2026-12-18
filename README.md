@@ -22,7 +22,7 @@
 
 <br>
 
-<!-- Languages, frameworks and tools -->
+<!-- Languages, frameworks and tools
 <h2>Things I code with</h2>
 
 <h3>Currently learning</h3>
@@ -84,7 +84,7 @@
 </a>
 
 <br>
-<br>
+<br>-->
 
 <h2>Some of my statistics</h2>
 
