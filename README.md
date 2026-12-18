@@ -128,16 +128,16 @@ Sunday                   133 commits         ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Bash                     2 hrs 31 mins       ███████████████████░░░░░░   77.29 % 
-shell script             40 mins             █████░░░░░░░░░░░░░░░░░░░░   20.55 % 
-JSON                     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.27 % 
-env                      1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.90 % 
+Bash                     2 hrs 20 mins       ███████████████████░░░░░░   75.92 % 
+shell script             40 mins             █████░░░░░░░░░░░░░░░░░░░░   21.78 % 
+JSON                     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.34 % 
+env                      1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.96 % 
 
 🔥 Editors: 
-Zed                      3 hrs 16 mins       █████████████████████████   100.00 % 
+Zed                      3 hrs 4 mins        █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Linux                    3 hrs 16 mins       █████████████████████████   100.00 % 
+Linux                    3 hrs 4 mins        █████████████████████████   100.00 % 
 ```
 
 **I Mostly Code in Java** 
@@ -153,7 +153,7 @@ JavaScript               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 2026-12-17 03:54:18 UTC
+ Last Updated on 2026-12-18 03:11:49 UTC
 <!--END_SECTION:statistics-->
 
 <hr>
